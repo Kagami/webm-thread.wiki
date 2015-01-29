@@ -67,7 +67,8 @@ TODO
 Примеры:
 - `ffmpeg -i animu.mkv -sn -ss 10:00 -t 20 -vf subtitles=animu.mkv out.webm`
 - экранирование символов пути в windows:
-    ffmpeg -i "z:\anime\[Victorique] Gosick [BD][h264-720p_FLAC]\[Victorique ]_Gosick_-_01_[BD][h264-720p][FLAC][A31D882E].mkv" ^
-        -t 10 -vf "scale=640:-1,subtitles='z\:\\anime\\[Victorique] Gosick [BD][h264-720p_FLAC]\\[Victorique]_Gosick_ -_01_[BD][h264-720p][FLAC][A31D882E].mkv'" ^
-        -b:v 5m -crf 20 out.webm
-
+```
+ffmpeg -i "z:\anime\[Victorique] Gosick [BD][h264-720p_FLAC]\[Victorique ]_Gosick_-_01_[BD][h264-720p][FLAC][A31D882E].mkv" ^
+    -t 10 -vf "scale=640:-1,subtitles='z\:\\anime\\[Victorique] Gosick [BD][h264-720p_FLAC]\\[Victorique]_Gosick_-_01_[BD][h264-720p][FLAC][A31D882E].mkv'" ^
+    -b:v 5m -crf 20 out.webm
+```
