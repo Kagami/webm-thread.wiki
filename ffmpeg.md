@@ -54,3 +54,20 @@
 - `ffmpeg -ss 1:10 -i animu.mkv -t 15 out.webm` (вырезать 15 секунд начиная с минуты десяти секунд);
 - `ffmpeg -i animu.mkv -ss 1:10 -to 1:25 out.webm` (то же самое, но дольше);
 - `ffmpeg -ss 1:10 -i animu.mkv -to 1:25 out.webm` (неправильно: вместо 15 секунд вырежет 1:25).
+
+
+## Фильтры
+### Способы применения фильтров
+### Экранирование параметров
+TODO
+
+### Субтитры (наложение хардсаба)
+Для этого у ffmpeg есть два фильтра: `subtitles` и `ass`.  Разница между ними в том, что фильтр subtitles умеет доставать сабы из контейнеров, но может падать с ошибкой при работе с отдельными файлами субтитров, а ass предназначен для работы исключительно с последними.
+
+Примеры:
+- `ffmpeg -i animu.mkv -sn -ss 10:00 -t 20 -vf subtitles=animu.mkv out.webm`
+- экранирование символов пути в windows:
+    ffmpeg -i "z:\anime\[Victorique] Gosick [BD][h264-720p_FLAC]\[Victorique ]_Gosick_-_01_[BD][h264-720p][FLAC][A31D882E].mkv" ^
+        -t 10 -vf "scale=640:-1,subtitles='z\:\\anime\\[Victorique] Gosick [BD][h264-720p_FLAC]\\[Victorique]_Gosick_ -_01_[BD][h264-720p][FLAC][A31D882E].mkv'" ^
+        -b:v 5m -crf 20 out.webm
+
