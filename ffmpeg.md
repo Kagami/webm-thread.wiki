@@ -72,3 +72,4 @@ ffmpeg -i "z:\anime\[Victorique] Gosick [BD][h264-720p_FLAC]\[Victorique ]_Gosic
     -t 10 -vf "scale=640:-1,subtitles='z\:\\anime\\[Victorique] Gosick [BD][h264-720p_FLAC]\\[Victorique]_Gosick_-_01_[BD][h264-720p][FLAC][A31D882E].mkv'" ^
     -b:v 5m -crf 20 out.webm
 ```
+Для рендеринга шрифтов в щиндовс нужно [[настроить fontconfig|fontconfig-on-windows]].
