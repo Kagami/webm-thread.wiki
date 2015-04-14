@@ -16,8 +16,8 @@
 |-qcomp 	|	|float 0 - 1, 0 = CBR, 1 = VBR, (default 0.5)
 |-g 	        |Максимальное расстояние между ключевыми кадрами (кадры) 	
 |-keyint_min 	|Minimum keyframe interval (frames) 	
-|-auto-alt-ref 	|Enable use of alternate reference frames (2-pass only) 	|(0 disabled, 1 enabled <default 0>)
-|-lag-in-frames 	|number of frames to look ahead for when encoding, 0 no limit 	|0-25
+|-auto-alt-ref 	|Включить использование altref-кадров (только при двух проходах) 	|(0 выключено, 1 включено, по умолчаию 0)
+|-lag-in-frames 	|Количество кадров, на которое энкодер смотрит вперёд. Используется для принятия решения о замене golden frame 	|0-25
 |-arnr-maxframes 	|max frames used in creating alt. ref. 	
 |-arnr-strength 	|Strength of the temporal filter used in altref 	|0-6
 |-arnr-type 	|altref noise reduction filter type 	backward (Backward Blur), forward (Forward Blur), centered (Center Blur) <default>
