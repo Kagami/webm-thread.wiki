@@ -70,13 +70,17 @@
 Для этого есть два параметра:
 
 - `-deadline 0..over9000` (синоним: `-quality`) — допустимое кол-во микросекунд на кодирование одного кадра; специальные значения и константы:
-    - 0 (best): без ограничений;
+    - 0 (best): без ограничений, максимальное качество;
     - 1 (realtime): завершить кодирование как можно быстрее;
     - 1000000 (good): 1 секунда, значение по умолчанию.
 
-    При использовании -quality good (значение по умолчанию) качество результата зависит от быстродействия процессора. [Ещё](http://www.webmproject.org/docs/webm-sdk/usage.html#usage_deadline).
+    При значениях больше единицы:
+    - в однопроходном режиме опаздывающие кадры кодируются в режиме realtime, укладывающиеся в указанный лимит времени — по профилю -cpu-used;
+    - в двухпроходном режиме всегда используется профиль -cpu-used.
+        
+[Ещё](http://www.webmproject.org/docs/webm-sdk/usage.html#usage_deadline).
 
-- `-cpu-used 0..8`  (синоним: `-speed`, по умолчанию 1) — профили энкодера, от более ресурсоёмких и эффективных к менее, см. [vp9/encoder/vp9_speed_features.c](https://github.com/webmproject/libvpx/blob/master/vp9/encoder/vp9_speed_features.c).
+- `-cpu-used 0..8`  (синоним: `-speed`, по умолчанию 1) — профили энкодера для -quality good, от более ресурсоёмких и эффективных к менее, см. [vp9/encoder/vp9_speed_features.c](https://github.com/webmproject/libvpx/blob/master/vp9/encoder/vp9_speed_features.c).
 
 
 ## Звук
