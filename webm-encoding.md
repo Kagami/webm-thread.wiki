@@ -17,7 +17,7 @@
 
 Пожать фрагмент aminu.mkv с 1:10 по 1:50 в VP8/Vorbis одним проходом:
 
-`ffmpeg -s 1:10 -i animu.mkv -t 40 -b:v 0 -crf 30 out.webm`
+`ffmpeg -ss 1:10 -i animu.mkv -t 40 -b:v 0 -crf 30 out.webm`
 
 Можно улучшить сжатие, указав кодек vp9 (`-c:v vp9` перед `out.webm`).
 
