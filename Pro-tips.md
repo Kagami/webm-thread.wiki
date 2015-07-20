@@ -65,7 +65,7 @@ FFmpeg позволяет зацикливать статичные изобра
 ffmpeg -r 1 -loop 1 -i pic.png -i music.flac \
   -map 0:v -map 1:a \
   -c:a libvorbis -q:a 9 \
-  -c:v vp8 -b:v 0 -crf 16 -g 360 -vf scale=-1:720 \
+  -c:v vp8 -b:v 0 -crf 16 -g 360 -vf scale=-1:720 -pix_fmt +yuv420p \
   -shortest output.webm
 ```
 
