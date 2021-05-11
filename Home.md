@@ -1,10 +1,1 @@
-### Добро пожаловать в вики WebM-треда!
-
-Вики на данный момент находится в разработке, многие статьи не дописаны.
-
-Содержание:
-- [[Глосссарий|glossary]] — основные понятия из терминологии сжатия видео.
-- [[Кодирование WebM|webm-encoding]] — кодирование webm'ок на практике, разбор параметров применяемых при этом кодеков.
-- [[ffmpeg]] — разбор синтаксиса параметров утилиты ffmpeg, практические примеры применения фильтров.
-- [[Установка ffmpeg на windows|installing-ffmpeg-on-windows]] — инструкция по её установке и настройке в распространённой ОС. Там же присутствует информация о превью в [[Проводнике Windows|installing-ffmpeg-on-windows#Превью-у-вебмок-на-windows]].
-- [[Pro-tips]] — различные техники, применяемые при создании webm'ок.
+[WPS PDF to Word Converter Crack ](https://crackcool.com/wps-pdf-to-word-converter-cracked/)Windows keeps your fonts and layouts intact, including bullets and tables. Adobe PDF files can be easily converted to DOC / DOCX without registration.
